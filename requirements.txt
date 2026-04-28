@@ -1,0 +1,14 @@
+crewai
+langgraph
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+firebase-admin
+beautifulsoup4
+requests
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+python-dotenv
